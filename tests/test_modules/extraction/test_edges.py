@@ -1967,7 +1967,8 @@ class TestCsharpImports:
     def _source(path: str, content: str) -> dict:
         return {"path": path, "file_type": "source", "subtype": "csharp", "content": content}
 
-    def _edges(self, *files: dict) -> dict:
+    @staticmethod
+    def _edges(*files: dict) -> dict:
         return extract_edges_batch(files=list(files), repo_name="r", repo_path="/repo", edge_types={EdgeType.IMPORTS, EdgeType.USES})
 
     @staticmethod
@@ -2037,7 +2038,7 @@ class TestCsharpDirectivesOnOneLine:
 
     _source = staticmethod(TestCsharpImports._source)
     _imported = staticmethod(TestCsharpImports._imported)
-    _edges = TestCsharpImports._edges
+    _edges = staticmethod(TestCsharpImports._edges)
 
     def _order(self, page: str) -> set[tuple[str, str]]:
         return self._imported(
@@ -2076,7 +2077,7 @@ class TestCsharpAliasTargets:
 
     _source = staticmethod(TestCsharpImports._source)
     _imported = staticmethod(TestCsharpImports._imported)
-    _edges = TestCsharpImports._edges
+    _edges = staticmethod(TestCsharpImports._edges)
 
     def _run(self, page: str) -> dict:
         order = self._source("core/Order.cs", "namespace Acme.Core;\nclass Order { }\n")
