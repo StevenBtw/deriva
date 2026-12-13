@@ -226,3 +226,16 @@ jobs:
 
       - name: Audit dependencies
         run: uv run pip-audit --skip-editable --ignore-vuln CVE-2025-69872  # skip the project itself (not on PyPI); diskcache pickle CVE: Deriva's JSONOnlyDisk refuses pickled rows
+
+  # The one check that a pull request needs before it can be merged. The job `security` is not in it
+  ci-ok:
+    name: ci-ok
+    if: always()
+    needs: [lint, typos, docs, typecheck, test, frontend, packages]
+    runs-on: ubuntu-latest
+    steps:
+      - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: |
+          echo "A job that ran failed or was cancelled"
+          exit 1
+      - run: echo "Every job that ran passed"
