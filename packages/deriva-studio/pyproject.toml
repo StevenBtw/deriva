@@ -10,7 +10,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "S. T. Grond", email = "steven@deriva.dev" }]
 dependencies = [
     "deriva-cli==0.9.1",
-    "fastapi>=0.162.7,<0.163",
+    "fastapi>=0.168,<0.169",
     "uvicorn>=0.54,<0.55",
     "anywidget-graph>=1.0,<2",
     "anywidget-archimate>=1.0,<2",
