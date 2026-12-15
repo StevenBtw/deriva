@@ -1,6 +1,6 @@
 [project]
 name = "deriva-cli"
-version = "0.9.1"
+version = "0.9.2"
 description = "Deriva is a research project aimed at enabling digital architects by automating the derivation of enterprise architecture models. Deriva uses dual knowledge graphs, heuristics and LLM's."
 # The PyPI page; README.md is the repository's own
 readme = "packages/README-deriva-cli.md"
@@ -45,18 +45,18 @@ dependencies = [
     "duckdb>=2,<3",
     "grafeo>=0.6.2,<0.7",
     # Code Analysis (tree-sitter)
-    "tree-sitter>=0.26.1,<0.27",
+    "tree-sitter>=0.27,<0.28",
     "tree-sitter-python>=0.25,<0.26",
     "tree-sitter-javascript>=0.25,<0.26",
     "tree-sitter-java>=0.23.5,<0.24",
-    "tree-sitter-c-sharp>=0.23,<0.24",
+    "tree-sitter-c-sharp>=0.24,<0.25",
     "tree-sitter-go>=0.25,<0.26",
     # Document Parsing
     "pypdf>=7.1,<8",
     "python-docx>=1.2,<2",
     # NLP (business concept candidate terms; pinned, the versions decide the output; the spaCy pipelines download on first use)
     "spacy==3.8.18",
-    "ctranslate2==4.9.1",
+    "ctranslate2==4.9.2",
     "sentencepiece==0.2.3",
     # Graph Algorithms
     "solvor>=1.0,<2",

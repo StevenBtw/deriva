@@ -1,6 +1,6 @@
 [project]
 name = "deriva-studio"
-version = "0.9.1"
+version = "0.9.2"
 description = "Deriva Studio: derive ArchiMate models from code repositories in your browser (includes the deriva-cli command)."
 readme = "README.md"
 requires-python = ">=3.14"
@@ -9,9 +9,9 @@ license = "AGPL-3.0-or-later"
 license-files = ["LICENSE"]
 authors = [{ name = "S. T. Grond", email = "steven@deriva.dev" }]
 dependencies = [
-    "deriva-cli==0.9.1",
-    "fastapi>=0.162.7,<0.163",
-    "uvicorn>=0.54,<0.55",
+    "deriva-cli==0.9.2",
+    "fastapi>=0.168,<0.169",
+    "uvicorn>=0.56,<0.57",
     "anywidget-graph>=1.0,<2",
     "anywidget-archimate>=1.0,<2",
 ]
