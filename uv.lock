@@ -533,7 +533,7 @@ wheels = [
 
 [[package]]
 name = "deriva-cli"
-version = "0.9.1"
+version = "0.9.2"
 source = { editable = "." }
 dependencies = [
     { name = "ctranslate2" },
@@ -622,7 +622,7 @@ docs = [{ name = "zensical", specifier = ">=0.1.1" }]
 
 [[package]]
 name = "deriva-dev"
-version = "0.9.1"
+version = "0.9.2"
 source = { editable = "packages/deriva-dev" }
 dependencies = [
     { name = "deriva-studio" },
@@ -633,7 +633,7 @@ requires-dist = [{ name = "deriva-studio", editable = "packages/deriva-studio" }
 
 [[package]]
 name = "deriva-studio"
-version = "0.9.1"
+version = "0.9.2"
 source = { editable = "packages/deriva-studio" }
 dependencies = [
     { name = "anywidget-archimate" },

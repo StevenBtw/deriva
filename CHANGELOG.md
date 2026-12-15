@@ -2,6 +2,19 @@
 
 All notable changes to Deriva, which derives ArchiMate models from code with knowledge graphs, heuristics and LLMs: a record of architectural decisions, resets, and a lot of trial and error.
 
+## [0.9.2] - 2026-12-15
+
+Maintenance release: updates the dependencies this package ships. The last full release is [0.9.1](https://github.com/StevenBtw/deriva/releases/tag/v0.9.1).
+
+### Dependencies
+
+- **fastapi `>=0.168,<0.169`**: the requirement was `>=0.162.7,<0.163`.
+- **uvicorn `>=0.56,<0.57`**: the requirement was `>=0.54,<0.55`.
+- **tree-sitter `>=0.26.1,<0.28`**: the requirement was `>=0.26.1,<0.27`.
+- **tree-sitter-c-sharp `>=0.23,<0.25`**: the requirement was `>=0.23,<0.24`.
+- **ctranslate2 `==4.9.2`**: the requirement was `==4.9.0`.
+- **Locked dependencies are refreshed**: 6 packages in `studio/package-lock.json` moved to newer versions.
+
 ## [0.9.1] - 2026-11-14
 
 Studio look and docs release: Deriva Studio takes the Deriva identity, opens in dark and reads in IBM Plex Mono, and the documentation moves to docs.deriva.dev, built from this repository.
