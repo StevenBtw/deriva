@@ -10,8 +10,8 @@ Maintenance release: updates the dependencies this package ships. The last full 
 
 - **fastapi `>=0.168,<0.169`**: the requirement was `>=0.162.7,<0.163`.
 - **uvicorn `>=0.56,<0.57`**: the requirement was `>=0.54,<0.55`.
-- **tree-sitter `>=0.26.1,<0.28`**: the requirement was `>=0.26.1,<0.27`.
-- **tree-sitter-c-sharp `>=0.23,<0.25`**: the requirement was `>=0.23,<0.24`.
+- **tree-sitter `>=0.27,<0.28`**: the requirement was `>=0.26.1,<0.27`.
+- **tree-sitter-c-sharp `>=0.24,<0.25`**: the requirement was `>=0.23,<0.24`.
 - **ctranslate2 `==4.9.2`**: the requirement was `==4.9.0`.
 - **Locked dependencies are refreshed**: 6 packages in `studio/package-lock.json` moved to newer versions.
 
