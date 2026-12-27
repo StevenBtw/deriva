@@ -42,6 +42,7 @@ generator = false
 [project.theme]
 logo = "assets/logo.svg"
 favicon = "assets/favicon.svg"
+custom_dir = "overrides"
 font = false  # fonts are self-hosted: docs/stylesheets/extra.css and fonts/, nothing from Google
 features = [
   "navigation.tabs",

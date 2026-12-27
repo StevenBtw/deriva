@@ -126,6 +126,7 @@ def test_package_readmes_keep_one_install_line_and_point_to_the_docs(readme):
 WORKFLOWS = ROOT / ".github/workflows"
 SOURCES = (
     "docs/**",
+    "overrides/**",
     "zensical.toml",
     "CONTRIBUTING.md",
     "CHANGELOG.md",
