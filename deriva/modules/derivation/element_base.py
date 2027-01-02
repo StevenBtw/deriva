@@ -1245,7 +1245,7 @@ class ElementDerivationBase(ABC):
             return set()
         ids = [c.node_id for c in candidates]
         pairs = graph_manager.query(
-            "MATCH (a:Graph:Directory)-[:`Graph:CONTAINS`*]->(b:Graph:Directory) WHERE a.id IN $ids AND b.id IN $ids RETURN a.id AS a, b.id AS b",
+            "MATCH TRAIL (a:Graph:Directory)-[:`Graph:CONTAINS`*]->(b:Graph:Directory) WHERE a.id IN $ids AND b.id IN $ids RETURN a.id AS a, b.id AS b",
             {"ids": ids},
         )
         ancestors: dict[str, set[str]] = {}
@@ -1254,7 +1254,8 @@ class ElementDerivationBase(ABC):
         if not ancestors:
             return set()
         rows = graph_manager.query(
-            "MATCH (d:Graph:Directory)-[:`Graph:CONTAINS`*]->(f:Graph:File) WHERE d.id IN $ids AND f.active = true AND f.fileType = $file_type RETURN d.id AS id, count(f) AS n",
+            "MATCH TRAIL (d:Graph:Directory)-[:`Graph:CONTAINS`*]->(f:Graph:File) WHERE d.id IN $ids "
+            "AND f.active = true AND f.fileType = $file_type RETURN d.id AS id, count(f) AS n",
             {"ids": ids, "file_type": nested.file_type},
         )
         files = {row["id"]: row["n"] for row in rows}
